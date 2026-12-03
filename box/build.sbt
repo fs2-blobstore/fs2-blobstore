@@ -1,5 +1,5 @@
 name := "box"
 
 libraryDependencies ++= Seq(
-  "com.box" % "box-java-sdk" % "10.21.0"
+  "com.box" % "box-java-sdk" % "10.22.0"
 )
