@@ -1,4 +1,4 @@
-addSbtPlugin("org.scoverage"  % "sbt-scoverage"  % "2.4.4")
+addSbtPlugin("org.scoverage"  % "sbt-scoverage"  % "2.4.5")
 addSbtPlugin("com.github.sbt" % "sbt-ci-release" % "1.12.1")
 addSbtPlugin("ch.epfl.scala"  % "sbt-scalafix"   % "0.14.6")
 addSbtPlugin("org.typelevel"  % "sbt-tpolecat"   % "0.5.7")
