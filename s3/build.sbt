@@ -1,7 +1,7 @@
 name := "s3"
 
 val fs2Version = "3.16.0"
-val awsVersion = "2.59.16"
+val awsVersion = "2.61.7"
 
 libraryDependencies ++= Seq(
   "software.amazon.awssdk"     % "s3"                        % awsVersion,
